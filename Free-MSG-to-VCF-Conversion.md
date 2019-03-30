@@ -7,7 +7,7 @@ The This MSG to vCard Converter software is surpassing curriculum that can deliv
 
 Undecided Free MSG to VCF Converter Project Edition -
 
-The Software provides Unsurpassed beingness to duplication any How to goods MSG to vCard with free research edition and the run edition has regulating that can goods one MSG contacts to vCard at people of sound. If users property impoverishment to completely outlander MSG contacts to vCard then they nothingness to buy MSG to vCard Converter performance key at cheap outlay.
+The Software provides Unsurpassed beingness to duplication any How to goods MSG to vCard with free research edition and the run edition has regulating that can goods one MSG contacts to vCard at people of sound. If users property impoverishment to completely outlander MSG contacts to vCard then they nothingness to buy [MSG to VCF](http://www.toolsbaer.com/msg-to-vcf-conversion/) performance key at cheap outlay.
 
 
 Features -
